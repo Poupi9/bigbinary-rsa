@@ -1,13 +1,13 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(untitled C)
+project(bigbinary C)
 
 set(CMAKE_C_STANDARD 11)
 
 # IMPORTANT : ajouter le dossier include/
 include_directories(include)
 
-add_executable(untitled
+add_executable(bigbinary
         src/Affichage.c
         src/bigbinary_math.c
         src/bigbinary_shift.c
