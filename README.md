@@ -1,7 +1,5 @@
 # BigBinary – Manipulation de Grands Entiers en C
 
-Badges à ajouter ici (build, license, language…)
-
 ---
 
 ## Description
@@ -23,7 +21,7 @@ Le projet suit les trois phases définies dans le sujet officiel .
 
 ## Pour commencer
 
-Clonez le dépôt puis compilez avec `make` ou via votre IDE.
+Clonez le dépôt, puis compilez avec GCC, CMake ou votre IDE.
 
 ### Pré-requis
 
@@ -35,13 +33,17 @@ Clonez le dépôt puis compilez avec `make` ou via votre IDE.
 
 ## Démarrage
 
-Pour exécuter les tests :
+Pour compiler et exécuter les tests, depuis la racine du dépôt :
+
+```bash
+gcc -std=c11 -Iinclude src/*.c tests/Main.c -o bigbinary
+```
 
 ```bash
 ./bigbinary
 ```
 
-Le programme lit les données, applique les opérations (addition, soustraction, PGCD, modulo, exp. modulaire) puis affiche les résultats au format demandé dans les fichiers de test.
+Le programme applique les opérations (addition, comparaisons, PGCD, modulo, exponentiation modulaire) aux valeurs définies dans `tests/Main.c`, puis affiche les résultats.
 
 ---
 
@@ -67,7 +69,7 @@ Le programme lit les données, applique les opérations (addition, soustraction,
 ## Fabriqué avec
 
 * **C**
-* **Make** — automatisation de compilation
+* **CMake** — configuration de la compilation
 * **VSCode / CLion** — IDE
 
 ---

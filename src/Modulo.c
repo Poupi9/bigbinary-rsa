@@ -1,6 +1,6 @@
 
 #include <stdlib.h>
-#include "Bigbinary.h"
+#include "BigBinary.h"
 
 // Copie profonde
 static BigBinary bb_copy(const BigBinary *src)

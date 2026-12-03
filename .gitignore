@@ -1,0 +1,6 @@
+build/
+cmake-build-*/
+bigbinary
+*.o
+.DS_Store
+.idea/
